@@ -46,7 +46,7 @@ window.SPANORA = {
       description: [
         "Our Traditional Spanora Course follows a structured and effective language learning path. Each session includes a balanced combination of grammar, reading, listening, and writing, designed to build a strong and lasting foundation in Spanish.",
         "Lessons follow a clear academic progression while incorporating engaging activities, cultural insights, and real-life language nuances. Students are gradually introduced to professional and practical Spanish used in everyday communication.",
-        "Course fees are distributed among students. Capacity is minimum of 5 students and maximum of 10"
+        "Course fees are distributed among students, with a minimum group size of 5 and a maximum of 10 students."
       ],
       format: "Online · recordings available on request",
       // Temporary values for the owner to replace with finalized sublevel fees and hours.
