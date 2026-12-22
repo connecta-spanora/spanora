@@ -45,7 +45,8 @@ window.SPANORA = {
       label: "Language Core Program",
       description: [
         "Our Traditional Spanora Course follows a structured and effective language learning path. Each session includes a balanced combination of grammar, reading, listening, and writing, designed to build a strong and lasting foundation in Spanish.",
-        "Lessons follow a clear academic progression while incorporating engaging activities, cultural insights, and real-life language nuances. Students are gradually introduced to professional and practical Spanish used in everyday communication."
+        "Lessons follow a clear academic progression while incorporating engaging activities, cultural insights, and real-life language nuances. Students are gradually introduced to professional and practical Spanish used in everyday communication.",
+        "Course fees are distributed among students. Capacity is minimum of 5 students and maximum of 10"
       ],
       format: "Online · recordings available on request",
       // Temporary values for the owner to replace with finalized sublevel fees and hours.
@@ -103,7 +104,7 @@ window.SPANORA = {
       ]
     },
     {
-      name: "Via Entrenamiento",
+      name: "Via Entretenimiento",
       acronym: "",
       label: "Spanora Immersion Program",
       icon: "music",
@@ -130,7 +131,7 @@ window.SPANORA = {
         "This course focuses on professional vocabulary, workplace communication, presentations, and industry-relevant language skills to help you navigate international opportunities effectively."
       ],
       format: "Online · recordings available on request",
-      fees: [{ level: null, label: "Program fee", price: 2000 }]
+      fees: [{ level: null, label: "Program fee", price: 3000 }]
     }
   ],
   testimonials: [
