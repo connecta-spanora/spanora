@@ -1,7 +1,7 @@
 window.SPANORA = {
   config: {
     email: "Conecta@spanora.info",
-    whatsapp: "2001275368833",
+    whatsapp: "2001559006750",
     currency: "EGP",
     lensStyle: "torch",
     revealThreshold: 0.9
